@@ -2,19 +2,37 @@
   <img src="assets/logo.png" alt="OpenMontage" width="200">
 </p>
 
-<h1 align="center">OpenMontage</h1>
+<h1 align="center">CX</h1>
 
-<p align="center"><strong>The first open-source, agentic video production system.</strong></p>
+<p align="center"><strong>AI Agent 视频生产系统 — 自动发布到抖音</strong></p>
 
 <p align="center">
-  <a href="#start-from-a-video-you-already-love">Paste A Video</a> &nbsp;·&nbsp;
+  <em>基于 OpenMontage 构建，新增抖音自动发布能力</em>
+</p>
+
+<p align="center">
+  <a href="#差什么">抖音发布</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
-  <a href="#try-these-prompts">Try These Prompts</a> &nbsp;·&nbsp;
   <a href="#pipelines">Pipelines</a> &nbsp;·&nbsp;
   <a href="#how-it-works">How It Works</a> &nbsp;·&nbsp;
   <a href="docs/PROVIDERS.md">Providers</a> &nbsp;·&nbsp;
-  <a href="docs/PR_REVIEW_GUIDE.md">Review Guide</a> &nbsp;·&nbsp;
   <a href="AGENT_GUIDE.md">Agent Guide</a>
+
+
+## CX Feature: Douyin Auto-Publish
+
+CX extends OpenMontage with **Douyin Creator Studio auto-publishing** via Playwright.
+
+- **One-click upload** - Playwright automates Douyin creator login & video upload
+- **Schedule publish** - Set exact publish time, no manual work needed
+- **Batch queue** - Clip Factory pipeline outputs directly to publish queue
+- **Tag strategy** - Smart hashtag recommendations for Douyin
+
+Usage: Tell your agent "publish the video to Douyin at noon tomorrow" and it handles login -> upload -> schedule automatically.
+
+First-time use requires QR scan login once; session is reused afterwards.
+
+---
 </p>
 
 <p align="center">
